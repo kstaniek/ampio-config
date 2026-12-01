@@ -2514,12 +2514,18 @@ devices:
       - id: button2
         name: Przycisk 2
         states: [binout.2]
+        long_press_ms: 800
+        double_press_ms: 400
       - id: button3
         name: Przycisk 3
         states: [binout.3]
+        long_press_ms: 800
+        double_press_ms: 400
       - id: button4
         name: Przycisk 4
         states: [binout.4]
+        long_press_ms: 800
+        double_press_ms: 400
     # Independent RGB surfaces; keep both global LED gains at 100%.
     panel_lights:
       - id: symbol1
