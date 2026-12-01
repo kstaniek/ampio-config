@@ -2499,3 +2499,24 @@ devices:
           - binout.32
         area: Garaż
         device_class: garage
+
+  # M-DOT-4 verified on the CAN bus at 0x1F3E. Requires aioampio 2.5.0.
+  - can_id: 0x1f3e
+    name: Panel Gabinet
+    model: 8
+    area: Gabinet
+    touch_buttons:
+      - id: button1
+        name: Przycisk 1
+        states: [binout.1]
+        long_press_ms: 800
+        double_press_ms: 400
+      - id: button2
+        name: Przycisk 2
+        states: [binout.2]
+      - id: button3
+        name: Przycisk 3
+        states: [binout.3]
+      - id: button4
+        name: Przycisk 4
+        states: [binout.4]
