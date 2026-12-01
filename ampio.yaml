@@ -2570,7 +2570,7 @@ devices:
       - id: buzzer
         name: Buzzer
 
-  # M-DOT-15 Requires HACS 0.11.0 / aioampio 2.6.0.
+  # M-DOT-15 requires HACS 0.12.0 / aioampio 2.7.0.
   - can_id: 0x21e1
     name: Panel Salon
     model: 27
@@ -2578,8 +2578,7 @@ devices:
     touch_buttons:
       - id: button10
         name: Przycisk 10
-        states:
-          - binout.10
+        states: [binout.10]
         long_press_ms: 800
         double_press_ms: 400
     panel_lights:

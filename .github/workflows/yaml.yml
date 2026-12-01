@@ -11,5 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Install validation dependencies
+        run: python -m pip install aioampio==2.7.0 yamllint
       - name: Validate YAML file
         run: yamllint ampio.yaml
+      - name: Validate HACS Ampio configuration
+        run: python scripts/validate_config.py
