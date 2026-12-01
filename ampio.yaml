@@ -2508,24 +2508,29 @@ devices:
     touch_buttons:
       - id: button1
         name: Przycisk 1
-        states: [binout.1]
+        states:
+          - binout.1
         long_press_ms: 800
         double_press_ms: 400
       - id: button2
         name: Przycisk 2
-        states: [binout.2]
+        states:
+          - binout.2
         long_press_ms: 800
         double_press_ms: 400
       - id: button3
         name: Przycisk 3
-        states: [binout.3]
+        states:
+          - binout.3
         long_press_ms: 800
         double_press_ms: 400
       - id: button4
         name: Przycisk 4
-        states: [binout.4]
+        states:
+          - binout.4
         long_press_ms: 800
         double_press_ms: 400
+
     # Independent RGB surfaces; keep both global LED gains at 100%.
     panel_lights:
       - id: symbol1
@@ -2561,6 +2566,31 @@ devices:
         field: 4
         surface: status
     # One module-wide buzzer; durations use real seconds.
+    panel_buzzers:
+      - id: buzzer
+        name: Buzzer
+
+  # M-DOT-15 Requires HACS 0.11.0 / aioampio 2.6.0.
+  - can_id: 0x21e1
+    name: Panel Salon
+    model: 27
+    area: Salon
+    touch_buttons:
+      - id: button10
+        name: Przycisk 10
+        states:
+          - binout.1
+        long_press_ms: 800
+        double_press_ms: 400
+    panel_lights:
+      - id: symbol10
+        name: Podświetlenie przycisku 10
+        field: 10
+        surface: backlight
+      - id: status1
+        name: Status przycisku 10
+        field: 10
+        surface: status
     panel_buzzers:
       - id: buzzer
         name: Buzzer
