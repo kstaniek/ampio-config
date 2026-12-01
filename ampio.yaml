@@ -2500,7 +2500,7 @@ devices:
         area: Garaż
         device_class: garage
 
-  # M-DOT-4 verified on the CAN bus at 0x1F3E. Requires aioampio 2.5.0.
+  # M-DOT-4 verified at 0x1F3E. Requires HACS 0.11.0 / aioampio 2.6.0.
   - can_id: 0x1f3e
     name: Panel Gabinet
     model: 8
@@ -2520,3 +2520,41 @@ devices:
       - id: button4
         name: Przycisk 4
         states: [binout.4]
+    # Independent RGB surfaces; keep both global LED gains at 100%.
+    panel_lights:
+      - id: symbol1
+        name: Podświetlenie przycisku 1
+        field: 1
+        surface: backlight
+      - id: status1
+        name: Status przycisku 1
+        field: 1
+        surface: status
+      - id: symbol2
+        name: Podświetlenie przycisku 2
+        field: 2
+        surface: backlight
+      - id: status2
+        name: Status przycisku 2
+        field: 2
+        surface: status
+      - id: symbol3
+        name: Podświetlenie przycisku 3
+        field: 3
+        surface: backlight
+      - id: status3
+        name: Status przycisku 3
+        field: 3
+        surface: status
+      - id: symbol4
+        name: Podświetlenie przycisku 4
+        field: 4
+        surface: backlight
+      - id: status4
+        name: Status przycisku 4
+        field: 4
+        surface: status
+    # One module-wide buzzer; durations use real seconds.
+    panel_buzzers:
+      - id: buzzer
+        name: Buzzer
