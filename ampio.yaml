@@ -2579,7 +2579,7 @@ devices:
       - id: button10
         name: Przycisk 10
         states:
-          - binout.1
+          - binout.10
         long_press_ms: 800
         double_press_ms: 400
     panel_lights:
@@ -2587,7 +2587,7 @@ devices:
         name: Podświetlenie przycisku 10
         field: 10
         surface: backlight
-      - id: status1
+      - id: status10
         name: Status przycisku 10
         field: 10
         surface: status
