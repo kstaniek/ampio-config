@@ -2390,7 +2390,7 @@ devices:
           - binout.32
         area: Sypialnia
   - can_id: 6501
-    name: Żaluzje 1
+    name: Żaluzje 3
     model: 3
     pcb: 2
     sw_version: 10400
@@ -2574,6 +2574,8 @@ devices:
   - can_id: 0x21e1
     name: Panel Salon
     model: 27
+    pcb: 2
+    sw_version: 10032
     area: Salon
     touch_buttons:
       - id: button10

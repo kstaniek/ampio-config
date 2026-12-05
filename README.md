@@ -57,6 +57,12 @@ Library and HA tests use synthetic frames and mocked physical I/O for this
 model. Physical input, LED and buzzer acceptance on Panel Salon remains
 pending. LCD display control is outside this configuration.
 
+For Panel Salon at `0x21E1`, the reported hardware is PCB 2 with firmware
+10032. Touch events work after a full HA restart, but the user reports no
+response to backlight, status-light or buzzer commands with aioampio 2.7.0.
+The cause is not yet established. Treat output compatibility for this
+revision as unresolved, even when YAML validation passes.
+
 ## Other supported touch panels
 
 hacs-ampio 0.12.0 / aioampio 2.7.0 also support these
